@@ -1,0 +1,6 @@
+train: C:/Users/Lenovo/Deep_Learning/Chetan_DeepLearning_Notes/YOLO_Implementation/Dataset/train/images
+val: C:/Users/Lenovo/Deep_Learning/Chetan_DeepLearning_Notes/YOLO_Implementation/Dataset/val/images
+test: C:/Users/Lenovo/Deep_Learning/Chetan_DeepLearning_Notes/YOLO_Implementation/Dataset/test/images
+nc: 12
+names: ['Cake', 'Chair', 'Laptop', 'Leg', 'Mouse', 'Paper', 'Person', 'Pot', 'Shoes', 'Tree', 'Water can', 'objects']
+

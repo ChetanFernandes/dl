@@ -1,0 +1,6 @@
+Image ID,Image Path,True Label,Predicted Label,Confidence,Correct
+0,Dataset/test/images\IFAK7099_jpg.rf.9aca0a2bd324c1b1b14ac524625c1201.jpg,person,person,0.88,True
+1,Dataset/test/images\IMG_9651_JPG.rf.f97d446371bbe05794b467f00442ed81.jpg,person,person,0.86,True
+2,Dataset/test/images\IMG_9653_JPG.rf.7da19747bcd0473b9712b917736308cf.jpg,person,person,0.94,True
+3,Dataset/test/images\LQCX4625_jpg.rf.40cc78c581cc9d680abcc6a317f71d40.jpg,person,person,0.31,True
+4,Dataset/test/images\OIQJ1285_jpg.rf.49002c712ffa05411cee7a5fa3676b77.jpg,shoe,no prediction,0.00,False
